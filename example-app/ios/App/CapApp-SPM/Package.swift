@@ -4,25 +4,22 @@ import PackageDescription
 // DO NOT MODIFY THIS FILE - managed by Capacitor CLI commands
 let package = Package(
     name: "CapApp-SPM",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapApp-SPM",
             targets: ["CapApp-SPM"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", exact: "8.0.0"),
-        .package(name: "CapgoCapacitorAlarm", path: "../../../node_modules/.bun/@capgo+capacitor-alarm@file+../node_modules/@capgo/capacitor-alarm"),
-        .package(name: "CapgoCapacitorUpdater", path: "../../../node_modules/.bun/@capgo+capacitor-updater@8.47.10+15e98482558ccfe6/node_modules/@capgo/capacitor-updater")
+        .package(name: "capacitor-ios", path: "../../../node_modules/@capacitor/ios"),
+        .package(name: "CapgoCapacitorAlarm", path: "../../../node_modules/.bun/@capgo+capacitor-alarm@file+..+3a7ef322fa77d354/node_modules/@capgo/capacitor-alarm")
     ],
     targets: [
         .target(
             name: "CapApp-SPM",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm"),
-                .product(name: "CapgoCapacitorAlarm", package: "CapgoCapacitorAlarm"),
-                .product(name: "CapgoCapacitorUpdater", package: "CapgoCapacitorUpdater")
+                .product(name: "Capacitor", package: "capacitor-ios"),
+                .product(name: "CapgoCapacitorAlarm", package: "CapgoCapacitorAlarm")
             ]
         )
     ]
