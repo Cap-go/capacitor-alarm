@@ -111,8 +111,6 @@ Use `CapgoAlarm.checkPermissions()` to query whether AlarmKit (iOS) or the platf
 
 If your native runtime ships an older build of this plugin that predates the `checkPermissions` bridge, the JavaScript shim resolves with `{ granted: false, message: 'CapgoAlarm.checkPermissions is not implemented...' }` so you can gracefully fall back to feature detection or request an update.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -121,6 +119,8 @@ If your native runtime ships an older build of this plugin that predates the `ch
 - [`@capgo/capacitor-rich-notifications`](https://github.com/Cap-go/capacitor-rich-notifications) ([docs](https://capgo.app/docs/plugins/rich-notifications/)) — Native OS alarms (AlarmKit / Android AlarmClock & exact alarms) that break through silent/DND modes. Use for clock/wake-up alarms instead of standard scheduled notifications.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
