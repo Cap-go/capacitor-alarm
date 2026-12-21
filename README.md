@@ -1,6 +1,8 @@
-# @capgo/capacitor-alarm
+# Capacitor Alarm Plugin: Native iOS AlarmKit and Android Alarms
 
-Create real alarms in the system clock from your Capacitor app: AlarmKit on iOS 26 and later and the Alarm Clock intent on Android. Alarm and reminder apps get alarms that ring like the built-in clock.
+<a id="capgocapacitor-alarm"></a>
+
+Create real alarms in the system clock from your Capacitor app: AlarmKit on iOS 26 and later and the Alarm Clock intent on Android. Alarm and reminder apps get alarms that ring like the built-in clock. Install the npm package `@capgo/capacitor-alarm` on iOS and Android native builds (web is unavailable; listing and cancelling alarms is iOS 26+ only). Use it in Ionic apps and plain Capacitor projects.
 
 <a href="https://capgo.app/?ref=plugin_alarm"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-alarm" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -50,9 +52,13 @@ Essential for alarm clock apps, reminder apps, medication trackers, and any app 
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/alarm/
+Read the full [Capacitor Alarm plugin documentation](https://capgo.app/docs/plugins/alarm/) and [getting started guide](https://capgo.app/docs/plugins/alarm/getting-started/) on the Capgo docs.
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
+
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9).
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -64,20 +70,9 @@ The most complete doc is available here: https://capgo.app/docs/plugins/alarm/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+<a id="install"></a>
 
-v9 of `@capgo/capacitor-alarm` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-alarm@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Alarm plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -111,6 +106,21 @@ Use `CapgoAlarm.checkPermissions()` to query whether AlarmKit (iOS) or the platf
 
 If your native runtime ships an older build of this plugin that predates the `checkPermissions` bridge, the JavaScript shim resolves with `{ granted: false, message: 'CapgoAlarm.checkPermissions is not implemented...' }` so you can gracefully fall back to feature detection or request an update.
 
+<a id="migrating-from-v8-to-v9"></a>
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-alarm` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-alarm@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -120,7 +130,9 @@ If your native runtime ships an older build of this plugin that predates the `ch
 
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor Alarm plugin API
 
 <docgen-index>
 
