@@ -106,8 +106,6 @@ Use `CapgoAlarm.checkPermissions()` to query whether AlarmKit (iOS) or the platf
 
 If your native runtime ships an older build of this plugin that predates the `checkPermissions` bridge, the JavaScript shim resolves with `{ granted: false, message: 'CapgoAlarm.checkPermissions is not implemented...' }` so you can gracefully fall back to feature detection or request an update.
 
-<a id="migrating-from-v8-to-v9"></a>
-
 ## Migrating from v8 to v9
 
 v9 of `@capgo/capacitor-alarm` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
